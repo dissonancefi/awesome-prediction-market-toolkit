@@ -324,8 +324,6 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ---
 
-<a name="wallet--trader-analytics"></a>
-
 - **[Dissonance.fi](https://dissonance.fi/)**: Matches the same event across Kalshi, Polymarket, Limitless and other venues and flags price gaps after fees and order-book depth.
   Free real-time Telegram alerts with a 6h per-pair cooldown; Pro adds the full signal feed, API and WebSocket.
   - **Best for:** seeing cross-venue gaps as they open without watching several order books.
@@ -333,6 +331,8 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Pricing:** free Telegram feed; Pro $19 / 30 days or a weekly plan, crypto prepaid ([pricing](https://dissonance.fi/pricing)).
   - **Phase:** live.
   - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
+<a name="wallet--trader-analytics"></a>
 
 ## 🔍 Wallet & Trader Analytics
 
